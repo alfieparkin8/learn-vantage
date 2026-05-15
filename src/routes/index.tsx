@@ -74,7 +74,7 @@ function Hero() {
                   <div className="size-9 rounded-full border-2 border-background bg-gradient-to-br from-rose-200 to-rose-400" />
                 </div>
                 <span className="text-sm font-medium text-foreground/60">
-                  Trusted by 140+ UK families
+                  Trusted by over 100 UK families
                 </span>
               </div>
             </div>
